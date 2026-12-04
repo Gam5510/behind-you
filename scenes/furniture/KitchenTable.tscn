@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cxv4cjuifojry"]
+
+[ext_resource type="Texture2D" uid="uid://dhqeggyn8lgy3" path="res://assets/furniture/kitchen_table.png" id="1_qzdvw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7z23q"]
+size = Vector2(32, 22)
+
+[node name="KitchenTable" type="StaticBody2D" unique_id=1155079412]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=426551978]
+texture = ExtResource("1_qzdvw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2135233777]
+shape = SubResource("RectangleShape2D_7z23q")

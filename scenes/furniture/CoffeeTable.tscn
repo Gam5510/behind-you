@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b316tmp9rvc74"]
+
+[ext_resource type="Texture2D" uid="uid://dmbolhsjjx5j1" path="res://assets/furniture/coffee_table.png" id="1_icxoy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9emn9"]
+size = Vector2(22, 12)
+
+[node name="CoffeeTable" type="StaticBody2D" unique_id=1758665315]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1952393662]
+texture = ExtResource("1_icxoy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1606495914]
+shape = SubResource("RectangleShape2D_9emn9")

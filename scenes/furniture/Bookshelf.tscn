@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dvyk47vdvewlj"]
+
+[ext_resource type="Texture2D" uid="uid://b0sjv12ah7vtj" path="res://assets/furniture/bookshelf.png" id="1_y6fnf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d54nq"]
+
+[node name="Bookshelf" type="StaticBody2D" unique_id=1878415910]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=304474007]
+texture = ExtResource("1_y6fnf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1186997555]
+shape = SubResource("RectangleShape2D_d54nq")

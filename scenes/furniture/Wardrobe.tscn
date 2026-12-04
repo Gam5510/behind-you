@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bn88o05uuigwf"]
+
+[ext_resource type="Texture2D" uid="uid://blrgauwf0d0k" path="res://assets/furniture/wardrobe_sheet.png" id="1_ln1yg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6k3ie"]
+atlas = ExtResource("1_ln1yg")
+region = Rect2(0, 0, 22, 20)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvau2"]
+atlas = ExtResource("1_ln1yg")
+region = Rect2(22, 0, 22, 20)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kqjkx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6k3ie")
+}],
+"loop": 0,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvau2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6k3ie")
+}],
+"loop": 0,
+"name": &"closing",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvau2")
+}],
+"loop": 0,
+"name": &"open",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6k3ie")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvau2")
+}],
+"loop": 0,
+"name": &"opening",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p910a"]
+size = Vector2(22, 20)
+
+[node name="Wardrobe" type="StaticBody2D" unique_id=1699687233]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=568411529]
+sprite_frames = SubResource("SpriteFrames_kqjkx")
+animation = &"closed"
+autoplay = "closed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=397017912]
+shape = SubResource("RectangleShape2D_p910a")

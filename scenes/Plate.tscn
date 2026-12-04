@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bgydec2cb5a3t"]
+
+[ext_resource type="Script" uid="uid://c72fbecanyok1" path="res://scripts/plate.gd" id="1_6cmrx"]
+[ext_resource type="Texture2D" uid="uid://d3e3eiij0fw2w" path="res://assets/objects/plate.png" id="2_euho2"]
+[ext_resource type="Texture2D" uid="uid://dvsgnxnerybif" path="res://assets/light_stepped.tres" id="3_sa7cp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dgfsc"]
+size = Vector2(14, 14)
+
+[node name="Plate" type="Area2D" unique_id=890787617]
+script = ExtResource("1_6cmrx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=140670802]
+shape = SubResource("RectangleShape2D_dgfsc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=506922402]
+texture = ExtResource("2_euho2")
+hframes = 2
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1612093341]
+energy = 0.4
+texture = ExtResource("3_sa7cp")
+texture_scale = 0.15

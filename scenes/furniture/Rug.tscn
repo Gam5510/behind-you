@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://wo0lz27khjf9"]
+
+[ext_resource type="Texture2D" uid="uid://dihdaom3spowx" path="res://assets/furniture/rug.png" id="1_jbt3f"]
+
+[node name="Rug" type="Sprite2D" unique_id=1261040296]
+texture = ExtResource("1_jbt3f")

@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/build/
+assets.zip
+assets/furniture/
+assets/tileset.png
+assets/tileset.png.import
+assets/objects/

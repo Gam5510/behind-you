@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cvi5h485tgoxw"]
+
+[ext_resource type="Texture2D" uid="uid://b47002gwlvxt7" path="res://assets/furniture/fridge.png" id="1_ghvx1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj03n"]
+size = Vector2(11, 20)
+
+[node name="Fridge" type="StaticBody2D" unique_id=1017525953]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=544754406]
+texture = ExtResource("1_ghvx1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1571891026]
+shape = SubResource("RectangleShape2D_uj03n")

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d0d1ioycqw4us"]
+
+[ext_resource type="Texture2D" uid="uid://dre38smkmf7kh" path="res://assets/objects/front_door.png" id="1_hpvv5"]
+[ext_resource type="Texture2D" uid="uid://dvsgnxnerybif" path="res://assets/light_stepped.tres" id="2_akdjj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eiqrc"]
+size = Vector2(32, 6)
+
+[node name="Door" type="StaticBody2D" unique_id=1885746268]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=716170748]
+position = Vector2(0, 5)
+shape = SubResource("RectangleShape2D_eiqrc")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1301084469]
+texture = ExtResource("1_hpvv5")
+hframes = 2
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1720394851]
+color = Color(0.8156863, 0.16470589, 0.16470589, 1)
+energy = 0.4
+texture = ExtResource("2_akdjj")
+texture_scale = 0.15

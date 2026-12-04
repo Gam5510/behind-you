@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cekd568ahtpos"]
+
+[ext_resource type="Texture2D" uid="uid://daf0cuvpbwtho" path="res://assets/furniture/armchair.png" id="1_2trdf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gshzr"]
+size = Vector2(14, 21)
+
+[node name="Armchair" type="StaticBody2D" unique_id=2136022852]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=34535981]
+texture = ExtResource("1_2trdf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=417880836]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_gshzr")

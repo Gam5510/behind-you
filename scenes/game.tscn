@@ -1,0 +1,200 @@
+[gd_scene format=4 uid="uid://b14akgaki5j0p"]
+
+[ext_resource type="Script" uid="uid://buv65cy4s0uy5" path="res://scripts/game.gd" id="1_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://cfufd5oynrkb5" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="Texture2D" uid="uid://4aj8bcsts274" path="res://assets/tileset.png" id="1_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://bgydec2cb5a3t" path="res://scenes/Plate.tscn" id="4_p57ef"]
+[ext_resource type="PackedScene" uid="uid://d0d1ioycqw4us" path="res://scenes/door.tscn" id="5_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://w8ckkh171stv" path="res://scenes/furniture/Sofa.tscn" id="6_0tnpc"]
+[ext_resource type="PackedScene" uid="uid://bn88o05uuigwf" path="res://scenes/furniture/Wardrobe.tscn" id="8_kvpfn"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/Bed.tscn" id="9_dinhu"]
+[ext_resource type="PackedScene" uid="uid://cvi5h485tgoxw" path="res://scenes/furniture/Fridge.tscn" id="10_kvpfn"]
+[ext_resource type="PackedScene" uid="uid://cxv4cjuifojry" path="res://scenes/furniture/KitchenTable.tscn" id="11_dinhu"]
+[ext_resource type="PackedScene" uid="uid://dvyk47vdvewlj" path="res://scenes/furniture/Bookshelf.tscn" id="12_xbhj6"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/CoffeeTable.tscn" id="13_1nbea"]
+[ext_resource type="PackedScene" uid="uid://yhs5hr3ew0s7" path="res://scenes/furniture/KitchenSink.tscn" id="13_trtic"]
+[ext_resource type="PackedScene" uid="uid://bx6dbdymmmpkc" path="res://scenes/furniture/FloorLamp.tscn" id="14_14i1l"]
+[ext_resource type="PackedScene" uid="uid://cekd568ahtpos" path="res://scenes/furniture/Armchair.tscn" id="15_9dunw"]
+[ext_resource type="PackedScene" path="res://scenes/furniture/Rug.tscn" id="17_nvd3v"]
+[ext_resource type="PackedScene" uid="uid://b7x2beru1athx" path="res://scenes/furniture/Boxes.tscn" id="17_rysoc"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_a2wuc"]
+polygon = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_6qwho"]
+polygon = PackedVector2Array(-8, -8, 8, -8, 8, 0, -8, 0)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_rysoc"]
+polygon = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yqjtg"]
+texture = ExtResource("1_yqjtg")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+2:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_6qwho")
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+5:0/0 = 0
+5:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_rysoc")
+0:1/0 = 0
+0:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_a2wuc")
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_eiqrc"]
+occlusion_layer_0/light_mask = 1
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_yqjtg")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dgfsc"]
+size = Vector2(40, 40)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dgfsc"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.74509805)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.8, 0.8, 0.8, 0.1764706)
+
+[node name="game" type="Node2D" unique_id=1533282818]
+script = ExtResource("1_lbhrr")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1948125942]
+tile_map_data = PackedByteArray("AAD7/wQAAAAAAAEAAAD7/wUAAAADAAAAAAD8/wUAAAACAAAAAAD9/wUAAAAAAAAAAAD+/wUAAAACAAAAAAD//wUAAAACAAAAAAABAAUAAAACAAAAAAACAAUAAAACAAAAAAADAAUAAAADAAAAAAAEAAUAAAACAAAAAAAFAAUAAAACAAAAAAAGAAUAAAACAAAAAAAEAAYAAAAAAAAAAAAEAAcAAAAAAAAAAAD8/wQAAAAAAAAAAAD9/wQAAAAAAAAAAAD+/wQAAAAAAAAAAAD//wQAAAAAAAAAAAAAAAQAAAAAAAAAAAABAAQAAAAAAAAAAAACAAQAAAAAAAAAAAADAAQAAAAAAAAAAAAEAAQAAAAAAAAAAAAFAAQAAAAAAAAAAAAGAAQAAAAAAAAAAAAHAAQAAAAAAAAAAAAAAAUAAAACAAAAAAD8/wYAAAAAAAAAAAD//wYAAAAAAAAAAAD9/wYAAAAAAAAAAAD+/wYAAAAAAAAAAAABAAYAAAAAAAAAAAACAAYAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAcAAAAAAAAAAAD//wcAAAAAAAAAAAD+/wcAAAAAAAAAAAD9/wcAAAAAAAAAAAD8/wcAAAAAAAAAAAABAAcAAAAAAAAAAAACAAcAAAAAAAAAAAADAAcAAAAFAAEAAAADAAgAAAAFAAEAAAABAAgAAAAAAAAAAAACAAgAAAAAAAAAAAAAAAgAAAAAAAAAAAD//wgAAAAAAAAAAAD+/wgAAAAAAAAAAAD9/wgAAAAAAAAAAAD8/wgAAAAAAAAAAAD8/wkAAAAAAAAAAAD+/wkAAAAAAAAAAAD9/wkAAAAAAAAAAAAAAAkAAAAAAAAAAAD//wkAAAAAAAAAAAACAAkAAAAAAAAAAAABAAkAAAAAAAAAAAADAAkAAAAFAAEAAAAEAAgAAAAAAAAAAAAEAAkAAAAAAAAAAAD7/wYAAAAAAAEAAAD7/wcAAAAAAAEAAAD7/wgAAAAAAAEAAAAEAAoAAAACAAAAAAD7/woAAAADAAAAAAD7/wkAAAAAAAEAAAD8/woAAAACAAAAAAD9/woAAAACAAAAAAD+/woAAAACAAAAAAD//woAAAAAAAAAAAAAAAoAAAACAAAAAAABAAoAAAACAAAAAAACAAoAAAACAAAAAAADAAoAAAACAAAAAAAFAAoAAAAAAAAAAAAHAAoAAAACAAAAAAAIAAoAAAACAAAAAAAJAAoAAAACAAAAAAAKAAoAAAACAAAAAAALAAoAAAACAAAAAAAMAAoAAAADAAAAAAAMAAkAAAABAAEAAAAMAAcAAAABAAEAAAAMAAgAAAABAAEAAAAMAAYAAAABAAEAAAAMAAUAAAABAAEAAAAMAAQAAAABAAEAAAAHAAUAAAACAAAAAAAHAAYAAAAAAAAAAAAGAAYAAAAAAAAAAAAFAAYAAAAAAAAAAAAFAAcAAAAAAAAAAAAGAAcAAAAAAAAAAAAHAAcAAAAAAAAAAAAIAAcAAAAAAAAAAAAIAAUAAAACAAAAAAAIAAYAAAAAAAAAAAAIAAQAAAAAAAAAAAAJAAQAAAAAAAAAAAAKAAQAAAAAAAAAAAAKAAUAAAAAAAAAAAALAAUAAAACAAAAAAALAAQAAAAAAAAAAAAJAAUAAAACAAAAAAAJAAYAAAAAAAAAAAAKAAYAAAAAAAAAAAALAAYAAAAAAAAAAAALAAcAAAAAAAAAAAAKAAcAAAAAAAAAAAAJAAcAAAAAAAAAAAAHAAgAAAAAAAAAAAAGAAgAAAAAAAAAAAAFAAgAAAAAAAAAAAAFAAkAAAAAAAAAAAAGAAkAAAAAAAAAAAAHAAkAAAAAAAAAAAAIAAkAAAAAAAAAAAAJAAgAAAAAAAAAAAAIAAgAAAAAAAAAAAAJAAkAAAAAAAAAAAAKAAgAAAAAAAAAAAALAAkAAAAAAAAAAAALAAgAAAAAAAAAAAAKAAkAAAAAAAAAAAD7/wsAAAAAAAEAAAD8/wsAAAAAAAAAAAD9/wsAAAAAAAAAAAD+/wsAAAAAAAAAAAD//wsAAAAAAAAAAAAAAAsAAAAAAAAAAAABAAsAAAAAAAAAAAACAAsAAAAAAAAAAAADAAsAAAAAAAAAAAAEAAsAAAAAAAAAAAAFAAsAAAAAAAAAAAAGAAsAAAAAAAAAAAAHAAsAAAAAAAAAAAAIAAsAAAAAAAAAAAAKAAsAAAAAAAAAAAALAAsAAAAAAAAAAAAJAAsAAAAAAAAAAAAMAAsAAAABAAEAAAADAAYAAAAFAAEAAAAGAAoAAAACAAAAAAD7//3/AAADAAAAAAD7//7/AAAAAAEAAAD7////AAAAAAEAAAD7/wAAAAAAAAEAAAD7/wEAAAAAAAEAAAD7/wIAAAAAAAEAAAD8//3/AAACAAAAAAD8//7/AAAAAAAAAAD8////AAAAAAAAAAD8/wAAAAAAAAAAAAD8/wEAAAAAAAAAAAD8/wIAAAACAAAAAAD9//3/AAACAAAAAAD9//7/AAAAAAAAAAD9////AAAAAAAAAAD9/wEAAAAAAAAAAAD9/wIAAAACAAAAAAD+//3/AAACAAAAAAD+//7/AAAAAAAAAAD+////AAAAAAAAAAD+/wAAAAAAAAAAAAD+/wEAAAAAAAAAAAD+/wIAAAACAAAAAAD///3/AAACAAAAAAD///7/AAAAAAAAAAD/////AAAAAAAAAAD//wAAAAAAAAAAAAD//wEAAAAAAAAAAAD//wIAAAACAAAAAAAAAP3/AAACAAAAAAAAAP7/AAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAIAAAAAAAAAAAABAP3/AAACAAAAAAABAP7/AAAAAAAAAAABAP//AAAAAAAAAAABAAAAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAACAAAAAAACAP3/AAADAAAAAAACAP7/AAAFAAEAAAACAP//AAAFAAEAAAACAAAAAAAFAAEAAAACAAEAAAAFAAEAAAACAAIAAAACAAAAAAADAAIAAAACAAAAAAAEAAIAAAACAAAAAAAFAP3/AAADAAAAAAAFAP7/AAAAAAEAAAAFAP//AAAAAAEAAAAFAAAAAAAAAAEAAAAFAAEAAAAAAAEAAAAFAAIAAAACAAAAAAAGAP3/AAACAAAAAAAGAP7/AAAAAAAAAAAGAP//AAAAAAAAAAAGAAAAAAAAAAAAAAAGAAEAAAAAAAAAAAAGAAIAAAACAAAAAAAHAP3/AAACAAAAAAAHAP7/AAAAAAAAAAAHAP//AAAAAAAAAAAHAAAAAAAAAAAAAAAHAAEAAAAAAAAAAAAHAAIAAAAAAAAAAAAIAP3/AAACAAAAAAAIAP7/AAAAAAAAAAAIAP//AAAAAAAAAAAIAAAAAAAAAAAAAAAIAAEAAAAAAAAAAAAIAAIAAAACAAAAAAAJAP3/AAACAAAAAAAJAP7/AAAAAAAAAAAJAP//AAAAAAAAAAAJAAAAAAAAAAAAAAAJAAEAAAAAAAAAAAAJAAIAAAACAAAAAAAKAP3/AAACAAAAAAAKAP7/AAAAAAAAAAAKAP//AAAAAAAAAAAKAAAAAAAAAAAAAAAKAAEAAAAAAAAAAAAKAAIAAAACAAAAAAALAP3/AAACAAAAAAALAP7/AAAAAAAAAAALAP//AAAAAAAAAAALAAAAAAAAAAAAAAALAAEAAAAAAAAAAAALAAIAAAACAAAAAAAMAP3/AAADAAAAAAAMAP7/AAABAAEAAAAMAP//AAABAAEAAAAMAAAAAAABAAEAAAAMAAEAAAABAAEAAAAMAAIAAAADAAAAAAAJAA0AAAAEAAEAAAAJAA4AAAAAAAEAAAAJAA8AAAAAAAEAAAAKAA0AAAAAAAAAAAAKAA4AAAAAAAAAAAAKAA8AAAAAAAAAAAALAA0AAAAAAAAAAAALAA4AAAAAAAAAAAALAA8AAAAAAAAAAAAMAA0AAAABAAEAAAAMAA4AAAABAAEAAAAMAA8AAAABAAEAAAD7/w0AAAADAAAAAAD8/w0AAAACAAEAAAD9/w0AAAACAAEAAAD+/w0AAAACAAEAAAD//w0AAAACAAEAAAAAAA0AAAACAAEAAAABAA0AAAACAAEAAAACAA0AAAACAAEAAAADAA0AAAACAAEAAAAEAA0AAAACAAEAAAAFAA0AAAACAAEAAAAGAA0AAAACAAEAAAAHAA0AAAACAAEAAAAIAA0AAAACAAEAAAAJABAAAAAAAAEAAAAKABAAAAAAAAAAAAALABAAAAAAAAAAAAAMABAAAAABAAEAAAD8/wMAAAAAAAAAAAD9/wMAAAAAAAAAAAD+/wMAAAAAAAAAAAD//wMAAAAAAAAAAAAAAAMAAAAAAAAAAAABAAMAAAAAAAAAAAACAAMAAAAAAAAAAAADAAMAAAAAAAAAAAAEAAMAAAAAAAAAAAAFAAMAAAAAAAAAAAAGAAMAAAAAAAAAAAAHAAMAAAAAAAAAAAAIAAMAAAAAAAAAAAALAAMAAAAAAAAAAAAKAAMAAAAAAAAAAAAJAAMAAAAAAAAAAAAMAAMAAAABAAEAAAD7/wMAAAAAAAEAAAD7/wwAAAAAAAEAAAAMAAwAAAABAAEAAAAMABEAAAABAAEAAAAJABEAAAAAAAEAAAD8/wwAAAAAAAAAAAD9/wwAAAAAAAAAAAD+/wwAAAAAAAAAAAD//wwAAAAAAAAAAAAAAAwAAAAAAAAAAAABAAwAAAAAAAAAAAACAAwAAAAAAAAAAAADAAwAAAAAAAAAAAAEAAwAAAAAAAAAAAAFAAwAAAAAAAAAAAAGAAwAAAAAAAAAAAAHAAwAAAAAAAAAAAAIAAwAAAAAAAAAAAAJAAwAAAAAAAAAAAAKAAwAAAAAAAAAAAALAAwAAAAAAAAAAAAKABEAAAAAAAAAAAALABEAAAAAAAAAAAAJABIAAAADAAAAAAAKABIAAAADAAAAAAALABIAAAADAAAAAAAMABIAAAADAAAAAAD9/wAAAAAAAAAAAAA=")
+tile_set = SubResource("TileSet_eiqrc")
+
+[node name="Rug" parent="." unique_id=1781198847 instance=ExtResource("17_nvd3v")]
+position = Vector2(134, 130)
+
+[node name="Plate1" parent="." unique_id=1809977239 instance=ExtResource("4_p57ef")]
+position = Vector2(117, 192)
+
+[node name="Plate2" parent="." unique_id=445054716 instance=ExtResource("4_p57ef")]
+position = Vector2(154, 2)
+
+[node name="Shadows" type="Node2D" parent="." unique_id=1884153210 groups=["shadow"]]
+
+[node name="player" parent="." unique_id=2138556399 instance=ExtResource("1_uwrxv")]
+position = Vector2(0, 1)
+
+[node name="Door" parent="." unique_id=1885746268 instance=ExtResource("5_u5sy4")]
+position = Vector2(176, 280)
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1546597203]
+color = Color(0.03137255, 0.03137255, 0.03137255, 1)
+
+[node name="DoorZone" type="Area2D" parent="." unique_id=763655460]
+position = Vector2(176, 268)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DoorZone" unique_id=966360595]
+shape = SubResource("RectangleShape2D_dgfsc")
+
+[node name="Sofa" parent="." unique_id=1623890390 instance=ExtResource("6_0tnpc")]
+position = Vector2(85, 97)
+
+[node name="Wardrobe" parent="." unique_id=1716638476 instance=ExtResource("8_kvpfn")]
+position = Vector2(17, -29)
+
+[node name="Bed" parent="." unique_id=738986141 instance=ExtResource("9_dinhu")]
+position = Vector2(-45, -6)
+
+[node name="Fridge" parent="." unique_id=2094303795 instance=ExtResource("10_kvpfn")]
+position = Vector2(41, 95)
+
+[node name="KitchenSink" parent="." unique_id=1269999899 instance=ExtResource("13_trtic")]
+position = Vector2(1, 97)
+
+[node name="Armchair" parent="." unique_id=1635845733 instance=ExtResource("15_9dunw")]
+position = Vector2(26, 112)
+
+[node name="KitchenTable" parent="." unique_id=994333525 instance=ExtResource("11_dinhu")]
+position = Vector2(27, 131)
+
+[node name="Bookshelf" parent="." unique_id=829265572 instance=ExtResource("12_xbhj6")]
+position = Vector2(131, 97)
+
+[node name="CoffeeTable" parent="." unique_id=1923231351 instance=ExtResource("13_1nbea")]
+position = Vector2(85, 117)
+
+[node name="FloorLamp" parent="." unique_id=1519250621 instance=ExtResource("14_14i1l")]
+position = Vector2(183, 144)
+
+[node name="Boxes" parent="." unique_id=1361332376 instance=ExtResource("17_rysoc")]
+position = Vector2(179, -27)
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1682969660]
+
+[node name="Hint" type="PanelContainer" parent="UI" unique_id=1877432598]
+visible = false
+propagate_maximum_size = false
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -52.0
+offset_top = -60.0
+offset_right = 52.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dgfsc")
+
+[node name="Label" type="Label" parent="UI/Hint" unique_id=979036145]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8627451, 0.8627451, 0.8627451, 1)
+theme_override_font_sizes/font_size = 28
+text = "test tochno"
+horizontal_alignment = 1
+
+[node name="Fade" type="ColorRect" parent="UI" unique_id=1977313757]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="NightLabel" type="Label" parent="UI/Fade" unique_id=1184825500]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 48
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="body_entered" from="DoorZone" to="." method="_on_door_zone_body_entered"]
+[connection signal="body_exited" from="DoorZone" to="." method="_on_door_zone_body_exited"]

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://yhs5hr3ew0s7"]
+
+[ext_resource type="Texture2D" uid="uid://1mi0whj3d7ms" path="res://assets/furniture/kitchen_sink.png" id="1_o3vkf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_usw5l"]
+size = Vector2(64, 16)
+
+[node name="KitchenSink" type="StaticBody2D" unique_id=304407837]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2123191160]
+texture = ExtResource("1_o3vkf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=149986919]
+shape = SubResource("RectangleShape2D_usw5l")

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://zv07628a8df4"]
+
+[ext_resource type="Texture2D" uid="uid://6t3ous5epyrr" path="res://assets/furniture/bed.png" id="1_znu67"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m18hb"]
+size = Vector2(16, 32)
+
+[node name="Bed" type="StaticBody2D" unique_id=241347199]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=662939789]
+texture = ExtResource("1_znu67")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1827743853]
+shape = SubResource("RectangleShape2D_m18hb")

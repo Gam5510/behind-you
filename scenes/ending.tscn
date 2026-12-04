@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bsx0qywffk70"]
+
+[ext_resource type="Script" uid="uid://dvw54b3q8xnhq" path="res://scripts/ending.gd" id="1_mqjok"]
+
+[node name="Ending" type="Control" unique_id=202234306]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mqjok")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=733831549]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=2068574213]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_right = -80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/normal_font_size = 40
+bbcode_enabled = true
+scroll_active = false
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://v8i2w6r827jd"]
+
+[ext_resource type="Texture2D" uid="uid://yyiu1t4ccdg" path="res://assets/characters/child_shadow.png" id="1_0rvn4"]
+[ext_resource type="Script" uid="uid://d2bjg4ifwje3a" path="res://scripts/shadow.gd" id="1_jqplm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqplm"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bs2fw"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fvdbd"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arb4i"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tkqwg"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kimjs"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_piu8t"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(0, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jfb8u"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(16, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tgnsl"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(32, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j75ys"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kaxq6"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k1kjc"]
+atlas = ExtResource("1_0rvn4")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dgfsc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jqplm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bs2fw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fvdbd")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arb4i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tkqwg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kimjs")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_piu8t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jfb8u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tgnsl")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j75ys")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kaxq6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k1kjc")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_eiqrc"]
+radius = 4.0
+height = 16.0
+
+[node name="Shadow" type="Area2D" unique_id=1587350604 groups=["shadow"]]
+script = ExtResource("1_jqplm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=164391404]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_dgfsc")
+animation = &"up"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=511630790]
+position = Vector2(0, -8)
+shape = SubResource("CapsuleShape2D_eiqrc")
+debug_color = Color(0.33163098, 0.7056048, 3.85046e-07, 0.41960785)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
